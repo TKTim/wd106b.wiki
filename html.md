@@ -14,4 +14,4 @@
 # Form
 [Facebook](https://www.facebook.com/)
 <p>Twice Mina <3 </p>
-![Twice Mina](https://i.redd.it/qfov0rf9tjbz.jpg)
+![](https://i.redd.it/qfov0rf9tjbz.jpg)
